@@ -8,7 +8,8 @@ Build a skyline around two luminous canals. Fork the Godot 4.6.3 base, design yo
 
 Run these commands from a trusted copy on Linux with Godot 4.6.3, Python 3.11+ and OpenSSL 3 at /usr/bin/openssl. No package downloads are needed.
 
-    godot --path .
+Open the project with `godot --path .` for interactive use. For the same offline checks as CI, run these three Python commands. The last command adds a local Godot smoke test.
+
     python3 -IB tools/shard-qualify.py examples/starter-realm-city \
       --policy tests/fixtures/policy.json --registration tests/fixtures/registration.json
     python3 -IB tests/test_city.py
