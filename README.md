@@ -1,5 +1,10 @@
 # Realm City | Dawn Quay
 
+[![Godot 4.6.3](https://img.shields.io/badge/Godot-4.6.3-1967ac.svg)](https://github.com/augmentation-ai/Swkotg)
+[![Source available BSL-1.1](https://img.shields.io/badge/Source%20available-BSL--1.1-1967ac.svg)](LICENSE)
+
+[Game demo](https://youtu.be/ARjuUipuNbs) | [YouTube](https://www.youtube.com/@swkotg) | [Hosting rights](COMMERCIAL-LICENSING.md) | [Report a concern](SECURITY.md)
+
 Build a skyline around two luminous canals. Fork the Godot 4.6.3 base, design your district and run the Shard Qualification Gate. A city that passes can be submitted for operator review. Only an approved, paired city can join the galaxy. This preview runs entirely offline.
 
 **Source available under [Business Source License 1.1](LICENSE) (BUSL-1.1).** Read [hosting rights](COMMERCIAL-LICENSING.md), [branding](TRADEMARK.md), [contributions](CLA.md) and [safe submission](SECURITY.md) before sharing.
